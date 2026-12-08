@@ -1,9 +1,1 @@
-Hi,
-
-Have you received the CIS trigger yet?
-
-⁠UPDATE: As updated by the Active Batch team, the CIS jobs completed successfully, and AW_CIS has started at 03:22 AM PST.
-Hi Igor,
-
-The AdviceWorks, EasyInfoBO, and TradeReview AAC jobs are not running. Could you please check and investigate the issue?
-Could you please clarify the business impact of this issue and let us know which files or processes are related to it?
+Users can successfully access NetX360 by logging off AdviceWorks, clearing browser cache and cookies, restarting the browser, and relaunching NetX360 through Apps > NetX360. For users who continue to experience issues, access has been successfully validated using an Incognito browser session, with only one user remaining impacted, as confirmed by Emma Huston. Jeremy Johnson confirmed that his team has reproduced the issue reported by Navjot Singh and is actively reviewing SAML logs to determine the root cause. The investigation remains ongoing, and no ETA is currently available. Navjot Singh emphasized the need for a permanent fix to be implemented today to prevent recurrence, and Jeremy Johnson committed to providing regular updates as the investigation progresses.
